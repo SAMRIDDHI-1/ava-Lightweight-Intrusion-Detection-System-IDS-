@@ -1,0 +1,19 @@
+# ================================
+# Java IDS Sample Rules
+# ================================
+
+# File monitoring rules
+# Format: <FilePath> <ExpectedSHA256Hash>
+config/rules.txt expectedSHA256HashHere
+config/critical_config.txt expectedSHA256HashHere
+
+# Network monitoring rules
+# Suspicious IP addresses to monitor
+192.168.1.100
+10.0.0.5
+172.16.0.20
+
+# Suspicious ports (optional, for future extension)
+22
+23
+3389
